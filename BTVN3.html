@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <table>
+        <div>
+          <tr>
+            <td>
+              <b><label for="fullName">Họ và tên</label></b>
+            </td>
+            <td><input type="text" name="fullName" id="fullName" /></td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="email">Email</label></b>
+            </td>
+            <td><input type="email" name="email" id="email" /></td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="dateOfBirth">Ngày sinh</label></b>
+            </td>
+            <td><input type="date" name="dateOfBirth" id="dateOfBirth" /></td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="gender">Giới tính</label></b>
+            </td>
+            <td>
+              <input type="radio" name="gender" id="gender" />Nam
+              <input type="radio" name="gender" id="gender" />Nữ
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="phoneNumber">Số điện thoại</label></b>
+            </td>
+            <td><input type="tel" name="phoneNumber" id="phoneNumber" /></td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="major">Chuyên ngành</label></b>
+            </td>
+            <td><input type="text" name="major" id="major" /></td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="year">Năm nhập học</label></b>
+            </td>
+            <td>
+              <input
+                type="number"
+                name="year"
+                id="year"
+                size="3"
+                min="0"
+                max="3"
+              />
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="score">Điểm GPA</label></b>
+            </td>
+            <td>
+              <input
+                type="number"
+                name="score"
+                id="score"
+                size="3"
+                min="0"
+                max="3"
+              />
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="address">Địa chỉ</label></b>
+            </td>
+            <td>
+              <textarea
+                name="address"
+                id="address"
+                rows="2"
+                cols="25"
+              ></textarea>
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="class">Lớp học</label></b>
+            </td>
+            <td>
+              <select name="class" id="class">
+                <option value="Lớp 1">Lớp 1</option>
+                <option value="Lớp 2">Lớp 2</option>
+                <option value="Lớp 3">Lớp 3</option>
+                <option value="Lớp 4">Lớp 4</option>
+                <option value="Lớp 5">Lớp 5</option>
+                <option value="Lớp 6">Lớp 6</option>
+                <option value="Lớp 7">Lớp 7</option>
+              </select>
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td>
+              <b><label for="dateTime">Ngày đăng ký học</label></b>
+            </td>
+            <td>
+              <input type="datetime-local" name="dateTime" id="dateTime" />
+            </td>
+          </tr>
+        </div>
+
+        <div>
+          <tr>
+            <td colspan="2"><button type="submit">Gửi thông tin</button></td>
+          </tr>
+        </div>
+      </table>
+    </form>
+  </body>
+</html>
